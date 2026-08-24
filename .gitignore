@@ -1,0 +1,10 @@
+# Virtual Environment
+.venv/
+
+# Log files
+logs/
+*.log
+
+# Environment variables
+.env
+
